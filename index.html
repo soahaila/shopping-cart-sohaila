@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="brand">Modern Store</h1>
+      <div class="brand2">🛒</div>
+      <input type="text" id="search" class="search" placeholder="Search products...">
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section id="product-list" class="product-grid"></section>
+
+    <aside class="cart">
+      <h2>Your Cart</h2>
+      <div id="cart" class="cart-list"></div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Items</span>
+          <span id="count">0</span>
+        </div>
+        <div class="cart-actions">
+          <button id="clearBtn" class="btn secondary">Clear</button>
+          <button id="checkoutBtn" class="btn primary">Checkout</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast">Added to cart</div>
+
+  <div class="footer">Built with ❤️ Sohaila Ahmadi ❤️</div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
